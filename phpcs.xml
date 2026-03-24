@@ -31,7 +31,7 @@
     <!-- Rules -->
     <!-- ================================================ -->
 
-    <!-- Ref: https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties -->
+    <!-- Ref: https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties -->
 
     <!-- PSR1 Set -->
     <rule ref="PSR1.Classes.ClassDeclaration.MissingNamespace">
